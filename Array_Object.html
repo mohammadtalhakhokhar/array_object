@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+
+// 1
+let countries = ["Pakistan", "Turkey", "Malaysia", "Qatar", "Saudi Arabia"];
+document.write(countries);
+
+// 2
+let numbers = [10, 20, 30, 40];
+document.write(numbers[0]);
+document.write(numbers[numbers.length - 1]);
+
+// 3
+let fruits = ["Apple", "Mango", "Banana"];
+fruits.push("Orange");
+document.write(fruits);
+
+// 4
+let students = ["Ali", "Ahmed", "Sara", "Zain"];
+students.pop();
+document.write(students);
+
+// 5
+let cities = ["Lahore", "Karachi", "Islamabad"];
+cities.unshift("Multan");
+document.write(cities);
+
+// 6
+let nums = [10, 60, 45, 80, 30];
+let greater = nums.filter(num => num > 50);
+document.write(greater);
+
+// 7
+let arr = [5, 15, 25];
+let newArr = arr.map(num => num + 10);
+document.write(newArr);
+
+// 8
+let names1 = ["Ali", "Ahmed"];
+let names2 = ["Sara", "Zain"];
+let combined = names1.concat(names2);
+document.write(combined);
+
+// 9
+let products = ["Mobile", "Laptop", "Mouse", "Keyboard", "Tablet"];
+let exists = products.includes("Laptop");
+document.write(exists);
+
+// 10
+let values = [100, 200, 300];
+let first = values[0];
+let second = values[1];
+document.write(first);
+document.write(second);
+
+// 11 & 12
+let student = { name: "Ali", age: 20, course: "CS" };
+document.write(student.name);
+document.write(student["age"]);
+
+// 13
+let book = { title: "JS Basics", author: "John", price: 500 };
+book.price = 700;
+document.write(book.price);
+
+// 14
+let employee = { name: "Ahmed", age: 30, position: "Manager" };
+employee.department = "Sales";
+document.write(employee.name + employee.age + employee.position + employee.department);
+
+// 15
+let obj = { name: "Sara", age: 22, city: "Lahore" };
+delete obj.city;
+document.write(JSON.stringify(obj));
+
+// 16
+let car = { brand: "Toyota", model: "Corolla", year: 2022 };
+document.write(car.brand);
+document.write(car.model);
+document.write(car.year);
+
+// 17
+let person = { "full name": "Ali Khan", age: 25 };
+document.write(person["full name"]);
+
+// 18 & 19
+let studentsList = [
+  {name: "Ali", age: 20},
+  {name: "Sara", age: 22}
+];
+
+document.write(studentsList[0].name);
+document.write(studentsList[1].age);
+
+studentsList.push({name: "Ahmed", age: 21});
+document.write(JSON.stringify(studentsList));
+
+// 20
+let allStudents = [
+  {name: "Ali", age: 20, course: "CS"},
+  {name: "Sara", age: 22, course: "IT"},
+  {name: "Ahmed", age: 21, course: "SE"}
+];
+
+for (let i = 0; i < allStudents.length; i++) {
+  document.write(allStudents[i].name + allStudents[i].age + allStudents[i].course);
+}
+
+</script>
+
+</body>
+</html>
